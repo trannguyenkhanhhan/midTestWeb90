@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "1757085214687",
+      "username": "khanhHan",
+      "email": "khanhHan13@gmail.com",
+      "password": "123456",
+      "createdAt": "2025-09-05T15:13:34.687Z"
+    },
+    {
+      "id": "1757085875485",
+      "username": "hihihi",
+      "email": "test@gmail.com",
+      "password": "123456",
+      "createdAt": "2025-09-05T15:24:35.485Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1757085587052",
+      "userId": "1757085214687",
+      "content": "Hello!",
+      "createdAt": "2025-09-05T15:19:47.053Z",
+      "updatedAt": "2025-09-05T15:20:58.420Z"
+    }
+  ]
+}
